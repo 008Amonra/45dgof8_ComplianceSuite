@@ -214,8 +214,8 @@
     "name": "ᚱᛁ–Rita",
     "alt": "Lady 1gcQB",
     "thumb": "https://008amonra.github.io/45dgof8_ComplianceSuite/1gcQB.webp"
-  },
   {
+  },
     "id": "OFQ3f",
     "name": "ᛋᛁ–Reina",
     "alt": "Lady OFQ3f",
@@ -286,5 +286,11 @@
     "name": "charged_value",
     "alt": "still_prosperity",
     "thumb": "https://008amonra.github.io/45dgof8_ComplianceSuite/FXPwB.webp"
-   } 
-]
+   },
+    {
+    "id": "season_finale",
+    "name": "season-finale",
+    "alt": "everything",
+    "thumb": "https://008amonra.github.io/45dgof8_ComplianceSuite/egJwX.webp"
+   }
+ ]
