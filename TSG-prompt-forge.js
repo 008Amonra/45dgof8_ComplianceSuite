@@ -1032,7 +1032,7 @@ if (neutralSwitch) {
           bluewillow: "https://app.bluewillow.ai/",
           runway:     "https://app.runwayml.com/",
           playground: "https://playgroundai.com/",
-          dalle:      "https://chat.openai.com"
+          dalle:      "gpt-retired.html"
         };
 
         const url = destinations[target] || destinations.nightcafe;
@@ -1268,7 +1268,7 @@ if (neutralSwitch) {
           bluewillow: "https://app.bluewillow.ai/",
           runway:     "https://app.runwayml.com/",
           playground: "https://playgroundai.com/",
-          dalle:      "https://chat.openai.com"
+          dalle:      "gpt-retired.html"
         };
 
         const url = destinations[target] || destinations.nightcafe;
