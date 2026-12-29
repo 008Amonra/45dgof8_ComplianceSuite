@@ -281,13 +281,19 @@
     "alt": "prosperity",
     "thumb": "https://008amonra.github.io/45dgof8_ComplianceSuite/fT04O.webp"
    }, 
-  {
+   {
     "id": "charged_value",
     "name": "charged_value",
     "alt": "still_prosperity",
     "thumb": "https://008amonra.github.io/45dgof8_ComplianceSuite/FXPwB.webp"
    },
-    {
+   {
+    "id": "soon_season_finale",
+    "name": "soon_season-finale",
+    "alt": "soon",
+    "thumb": "https://008amonra.github.io/45dgof8_ComplianceSuite/k4hi4.webp"
+   },
+   {
     "id": "season_finale",
     "name": "season-finale",
     "alt": "everything",
